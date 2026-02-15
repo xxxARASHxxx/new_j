@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-neo-bg text-neo-text font-sans font-medium selection:bg-primary/30;
+  }
+
+  .dark body {
+    @apply bg-dark-bg text-dark-text;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-black uppercase tracking-tight;
+  }
+}
+
+@layer components {
+  .neo-border {
+    @apply border-neo-text border-3 dark:border-white;
+  }
+
+  .neo-border-4 {
+    @apply border-neo-text border-4 dark:border-white;
+  }
+
+  .neo-border-6 {
+    @apply border-neo-text border-6 dark:border-white;
+  }
+
+  .neo-shadow {
+    @apply shadow-neo dark:shadow-neo-dark;
+  }
+
+  .neo-interactive {
+    @apply transition-all active:translate-x-[2px] active:translate-y-[2px] active:shadow-none;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFFEF2;
+  border-left: 3px solid #1A1A1A;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #1A1A1A;
+  border-left: 3px solid #FFFFFF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00D9FF;
+  border: 3px solid #1A1A1A;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #00D9FF;
+  border: 3px solid #FFFFFF;
+}
